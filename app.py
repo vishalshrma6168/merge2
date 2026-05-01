@@ -1,2 +1,2 @@
-firstname="vishal"
-print(firstname)
+age=12
+print(age)
