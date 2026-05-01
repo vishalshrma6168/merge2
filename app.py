@@ -1,2 +1,2 @@
-age=12
-print(age)
+# abc
+abc="vishal"
