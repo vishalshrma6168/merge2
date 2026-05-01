@@ -1,2 +1,2 @@
-name="vishal"
-print("name",name)
+firstname="vishal"
+print(firstname)
